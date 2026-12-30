@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,interactive-widget=resizes-content">
+<title>Alina</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@500;700&family=Unbounded:wght@900&display=swap">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<canvas id="fur" aria-hidden="true"></canvas>
+<main>
+ <section id="stage" aria-label="Alina, её можно погладить"><h1 id="title">Alina</h1></section>
+ <section id="chat" aria-label="Чат">
+  <div id="log" aria-live="polite" tabindex="0"></div>
+  <div id="ask">
+   <button type="button" id="voice" data-fur="#ffd9ec,.3,24">Пришли голосовое</button>
+   <button type="button" id="video" data-fur="#ffd9ec,.3,24">Пришли кружок</button>
+  </div>
+  <form id="form">
+   <textarea id="text" rows="1" maxlength="2000" placeholder="Напиши Alina" aria-label="Сообщение" data-fur="#fff0f5,.2,26"></textarea>
+   <button id="send" data-fur="#d62878,.4,26">Отправить</button>
+  </form>
+  <div id="foot"><p id="note" role="status">Alina — нейросеть и может ошибаться</p><button type="button" id="again">Начать заново</button></div>
+ </section>
+</main>
+<script src="config.js"></script><script src="fur.js"></script><script src="chat.js"></script>
+</body></html>
